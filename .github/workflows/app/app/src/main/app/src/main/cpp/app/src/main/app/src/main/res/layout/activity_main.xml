@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/tvHud"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#CC121212"
+        android:padding="10dp"
+        android:text="GEO-COMMAND 3D PRO | جاهز للعمل"
+        android:textColor="#00E676"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnImportDem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. استيراد DEM / GIS" />
+
+        <Button
+            android:id="@+id/btnImportMbtiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. خريطة Offline (MBTiles)" />
+
+        <Button
+            android:id="@+id/btnContours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. خطوط الكنتور (25م)" />
+
+        <Button
+            android:id="@+id/btnSlope"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. تحليل الانحدار والوعورة" />
+
+        <Button
+            android:id="@+id/btnToggleMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. وضع: بث RF / رؤية" />
+    </LinearLayout>
+</FrameLayout>
